@@ -11,20 +11,20 @@ In order to build a project for UWP plateform, the following steps must be follo
 
 ### Microsoft Hololens 2
 
- 1. In Visual Studio, select Project-\>publish-\>create a package
+ 1. In Visual Studio, select `Project->publish->create a package`
  2. Leave the distribution and signature settings to default, or put your own
  3. Put the right version number
- 4. Select arm64 architecture
+ 4. Select `arm64` architecture
  5. Connect the hololens 2 to the pc on a charging usb port
  6. Via file explorer, copy the output files (app packages) in hololens 2
  7. Put the Hololens 2 on your head, and open the file explorer
  8. Go to where you copied the app package
- 9. Open the .appx file (the one with a box icon) and click on install/update
+ 9. Open the .appx file (the one with a box icon) and click on `install/update`
 10. Once, the installation is complete, you can execute the app
 
 ### Windows Mixed Reality Portal Simulator
 
-1. In Visual Studio, select Project-\>publish-\>create a package
+1. In Visual Studio, select `Project->publish->create a package`
 2. Leave the distribution and signature settings to default, or put your own
 3. Put the right version number
 4. Select x64 architecture
