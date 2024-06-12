@@ -8,4 +8,12 @@ Each XR Digital Twin stores the data of its interactable components and keep the
 
 The initialization of the Digital Twin relies on [Unity Coroutines](https://docs.unity3d.com/Manual/Coroutines.html) as well as asynchronous code. There are two reasons why: not blocking the main thread (which could result in an application complete freeze) and the download of the 3D model requires coroutines.
 
-However, the execution of the initialization is still linear: One step needs to be completed before the next one starts. The following diagram show the differents steps: 
+However, the execution of the initialization is still linear: One step needs to be completed before the next one starts. The following diagram show the differents steps:
+
+![init DT.png](uploads/92eed07816ae7f795bd528a732aa6536/init_DT.png)
+
+### Model Manipulation
+
+The model can manipulated, allowing the user to move, rotate and scale the model at their convenience. This relies on the [Microsoft Mixed Reality Toolkit 3(MRTK 3)](https://learn.microsoft.com/fr-fr/windows/mixed-reality/mrtk-unity/mrtk3-overview/) `Object manipulator` and `Bounds control` scripts. Additionally, the `Min Max Scale Constraint` MRTK script allows to minimum and maximum possible scale.
+
+//image 
