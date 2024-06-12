@@ -16,4 +16,6 @@ However, the execution of the initialization is still linear: One step needs to 
 
 The model can manipulated, allowing the user to move, rotate and scale the model at their convenience. This relies on the [Microsoft Mixed Reality Toolkit 3(MRTK 3)](https://learn.microsoft.com/fr-fr/windows/mixed-reality/mrtk-unity/mrtk3-overview/) `Object manipulator` and `Bounds control` scripts. Additionally, the `Min Max Scale Constraint` MRTK script allows to minimum and maximum possible scale.
 
-//image 
+//image
+
+### Interactable Components
