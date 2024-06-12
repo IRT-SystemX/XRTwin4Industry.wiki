@@ -1,0 +1,1 @@
+This page describes the different elements and scripts attached to the Digital Twin objects
