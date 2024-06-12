@@ -22,7 +22,7 @@ By **interactable components**, we mean the components with which the user can i
 
 Each XR Digital Twin stores the data of its interactable components and keep the UI up to data with these data. An XR Digital Twin also contain public methods to update its interactable components data that can be called by the **AAS server** whenever an update is received.
 
-The full details can be found here : \[XR Digital Twin\](https://git.irt-systemx.fr/jni1/xrtwin4industry/-/wikis/Project-architecture/Unity-application/XR-Digital-Twin)
+The full details can be found here : \[https://git.irt-systemx.fr/jni1/xrtwin4industry/-/wikis/Project-architecture/Unity-application/XR-Digital-Twin\](XR Digital Twin)
 
 ### User interaction system
 
