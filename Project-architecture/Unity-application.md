@@ -22,10 +22,12 @@ By **interactable components**, we mean the components with which the user can i
 
 Each XR Digital Twin stores the data of its interactable components and keep the UI up to data with these data. An XR Digital Twin also contain public methods to update its interactable components data that can be called by the **AAS server** whenever an update is received.
 
+The full details can be found here : \[https://git.irt-systemx.fr/jni1/xrtwin4industry/-/wikis/Project-architecture/Unity-application/XR-Digital-Twin\](XR Digital Twin)
+
 ### User interaction system
 
 The **User Interaction system** is what allows the user to interact with the application and its environnement. It uses the Mixed Reality Toolkit hand tracking features. It can follow the movements of the user hands and finger to allow intuitive interactions, like selecting an interactable component by "clicking" on it with a finger.
 
- In the future, other modes of interactions such as hand tracking could be added. 
+In the future, other modes of interactions such as hand tracking could be added.
 
 Please note however that the hardware needs to have hand tracking sensors to use this feature.
