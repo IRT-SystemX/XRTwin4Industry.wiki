@@ -1,4 +1,4 @@
-# Unity application
+# 5.3. Unity application
 
 The Unity application is composed of 3 mains components:
 
@@ -8,11 +8,9 @@ The Unity application is composed of 3 mains components:
 
 ### AAS Client
 
-The **AAS client** communicates with the Asset Administration Shell server to update the Digital Twins.
+The **AAS client** communicates with the Asset Administration Shell server to update the Digital Twins. It will request to the server to get the Digital Twins data at the start of the application, and will allows manage live data update from the server to the application using a MQTT queue. It can also communicate with the physical asset via the connector to request operations 
 
-When the application start, it will first send an API request to the AAS server using UnityWebRequest to get the Digital twins datas. The datas contains the Digital Twins models, as well as their interactable components, allowing the instanciate and initialize them.
-
-To allow live data update in the application when a change happens on the AAS server, the AAS Client uses a subcomponent called MQTTClient. The MQTTClient takes advantages of the publish/subscribe system allowed by the server. By subscribing to Digital Twins information, it will receive a message everytime these information are published on the server. It will then call the adequate method on the corresponding Digital Twin to update it.
+The full details can be found here : [XR Digital Twin](https://git.irt-systemx.fr/jni1/xrtwin4industry/-/wikis/Project-architecture/Unity-application/XR-Digital-Twin)
 
 ### XR Digital Twin
 
@@ -22,11 +20,11 @@ By **interactable components**, we mean the components with which the user can i
 
 Each XR Digital Twin stores the data of its interactable components and keep the UI up to data with these data. An XR Digital Twin also contain public methods to update its interactable components data that can be called by the **AAS server** whenever an update is received.
 
-The full details can be found here : [XR Digital Twin](https://git.irt-systemx.fr/jni1/xrtwin4industry/-/wikis/Project-architecture/Unity-application/XR-Digital-Twin)
+The full details can be found here : [XR Digital Twin](https://git.irt-systemx.fr/jni1/xrtwin4industry/-/wikis/5.-Project-architecture/Unity-application/5.3.1-AAS-Client)
 
 ### User interaction system
 
-The **User Interaction system** is what allows the user to interact with the application and its environnement. It uses the Mixed Reality Toolkit hand tracking features. It can follow the movements of the user hands and finger to allow intuitive interactions, like selecting an interactable component by "clicking" on it with a finger.
+The **User Interaction system** is what allows the user to interact with the application and its environment. It uses the Mixed Reality Toolkit hand tracking features. It can follow the movements of the user hands and finger to allow intuitive interactions, like selecting an interactable component by "clicking" on it with a finger.
 
 In the future, other modes of interactions such as hand tracking could be added.
 
