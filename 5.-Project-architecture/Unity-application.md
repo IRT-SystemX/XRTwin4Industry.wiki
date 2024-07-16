@@ -12,7 +12,7 @@ The **AAS client** communicates with the Asset Administration Shell server to up
 
 When the application start, it will first send an API request to the AAS server using UnityWebRequest to get the Digital twins datas. The datas contains the Digital Twins models, as well as their interactable components, allowing the instanciate and initialize them.
 
-To allow live data update in the application when a change happens on the AAS server, the AAS Client used a subcomponent called MQTTClient. The MQTTClient takes advantages of the publish/subscribe system allowed by the server. By subscribing to Digital Twins information, it will receive a message everytime these information are published on the server. It will then call the adequate method on the corresponding Digital Twin to update it.
+To allow live data update in the application when a change happens on the AAS server, the AAS Client uses a subcomponent called MQTTClient. The MQTTClient takes advantages of the publish/subscribe system allowed by the server. By subscribing to Digital Twins information, it will receive a message everytime these information are published on the server. It will then call the adequate method on the corresponding Digital Twin to update it.
 
 ### XR Digital Twin
 
