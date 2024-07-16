@@ -8,3 +8,4 @@ Project-architecture: 5.-Project-architecture
 4.-Data-model: 5.1-Data-model
 5.1-Data-model: 5.-Project-architecture/5.1-Data-model
 5.-Project-architecture/Unity-application/XR-Digital-Twin: 5.-Project-architecture/Unity-application/5.3.1-XR-Digital-Twin
+5.-Project-architecture/Unity-application/5.3.2-AAS-Client: 5.-Project-architecture/Unity-application/5.3.1-AAS-Client
