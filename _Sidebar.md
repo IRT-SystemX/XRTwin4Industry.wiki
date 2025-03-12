@@ -17,7 +17,7 @@
     * [5.3.1. AAS Client](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/5.3.1-AAS-Client)
     * [5.3.2. XR Digital Twin](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/5.3.2-XR-Digital-Twin)
     * [5.3.3. User Interaction System](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/5.3.3-User-Interaction-System)
-    * [5.3.4. List of scripts](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/5.4.4-List-of-scripts)
+    * [5.3.4. List of scripts](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/5.3.4-List-of-scripts)
     * [5.3.5. Scenario specific parts](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/5.3.5-Scenario-specific-parts)
 
 
