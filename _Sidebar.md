@@ -8,7 +8,7 @@
 * [3.2 AR Instructions](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/3.2-AR-Instructions)
 
 [4. 3D Model format](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/4.-3D-Model-format)
-* [4.1. Convert from CAD model](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/3.1-Convert-from-CAD-model)
+* [4.1. Convert from CAD model](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/4.1-Convert-from-CAD-model)
 
 [5. Project architecture](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/5.-Project-architecture)
 * [5.1. Datamodel](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/5.1-Data-model)
