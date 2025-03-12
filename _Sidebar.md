@@ -1,5 +1,5 @@
 # Wiki
-[1. Home](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/1.-Home)
+[1. Home](https://github.com/IRT-SystemX/XRTwin4Industry/wiki)
 
 [2. Build project](https://github.com/IRT-SystemX/XRTwin4Industry/wiki/2.-Build-project)
 
