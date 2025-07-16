@@ -2,7 +2,7 @@
 
 ![XRTwin4Industry](https://github.com/IRT-SystemX/XRTwin4Industry/blob/main/JNI-logo-XRTwin4I.png)
 
-**XRTwin4Industry** is a **JNI Asset** built to provide **eXtended Reality (XR)** capability to Industrial Digital Twinws in a standardized way. 
+**XRTwin4Industry** is a **JNI Asset** built to provide **eXtended Reality (XR)** capability to Industrial Digital Twins in a standardized way. 
 
 It is a framework designed to tackle key challenges in the use of XR for industrial digital twin applications, specifically focusing on **visualization**, **interaction**, **standardization**, and **interoperability**. By conducting a state-of-the-art review, we identify the major obstacles and propose solutions through an integrated methodology that encompasses a tailored data model and system architecture aligned with the IEC 63278 standard and the **Asset Administration Shell (AAS)** vision of Industry 4.0, ensuring compatibility with current industrial standards. 
 
